@@ -1,6 +1,6 @@
 Welcome to the icam-mobile-revival wiki! Sense - View - Detect - Alarm. Complete :) .
 
-iCam (Mobile Revival)
+# **iCam (Mobile Revival)**
 
 Video surveillance mobile application using camera phones, written mostly in Python
 
